@@ -1,0 +1,5 @@
+{
+  "name": "Advanced Wingo Predictor",
+  "description": "A sophisticated tool for predicting Wingo game outcomes using blended statistical strategies, live analytics, and optional AI-powered insights from Gemini. Features include historical data analysis, customizable prediction models, and offline capabilities with encrypted storage.",
+  "requestFramePermissions": []
+}
